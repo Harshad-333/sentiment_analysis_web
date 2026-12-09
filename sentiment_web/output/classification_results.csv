@@ -1,0 +1,16 @@
+id,text,label,predicted,score
+1,"The teacher explained everything clearly, I really enjoyed the class",positive,positive,0.743
+2,"Customer support solved my issue in minutes, thank you",positive,positive,0.743
+3,The new update made the app faster and better,positive,positive,0.44
+4,Smooth ride and a very polite driver,positive,neutral,0.0
+5,"Lovely gift, my sister was so happy",positive,positive,0.909
+6,The bus was late again and nobody informed us,negative,neutral,0.0
+7,The website crashes every time I try to pay,negative,negative,-0.103
+8,"Horrible internet service, it disconnects constantly",negative,negative,-0.542
+9,The course material was confusing and outdated,negative,negative,-0.226
+10,I am very unhappy with the way my complaint was handled,negative,negative,-0.648
+11,The office is closed on Sundays,neutral,neutral,0.0
+12,The form has to be submitted before the end of the month,neutral,neutral,0.0
+13,The class starts at 10 am in room 204,neutral,neutral,0.0
+14,The app is available on Android and iOS,neutral,neutral,0.0
+15,The bill shows the total for November,neutral,neutral,0.0

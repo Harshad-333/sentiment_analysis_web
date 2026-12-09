@@ -1,0 +1,4 @@
+flask
+vaderSentiment
+pandas
+matplotlib

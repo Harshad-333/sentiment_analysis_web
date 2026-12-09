@@ -1,0 +1,31 @@
+id,text,label
+1,"The product quality is excellent and I love it",positive
+2,"Fantastic customer service, very helpful staff",positive
+3,"Delivery was fast and the packaging was great",positive
+4,"Absolutely amazing experience, highly recommended",positive
+5,"The app is smooth, easy to use and very reliable",positive
+6,"Great value for money, I am very satisfied",positive
+7,"The food was delicious and the staff were friendly",positive
+8,"Wonderful design and the battery lasts all day",positive
+9,"Superb performance, exceeded my expectations",positive
+10,"I really enjoyed the movie, it was brilliant",positive
+11,"Terrible quality, it broke after two days",negative
+12,"Very poor customer service, nobody answered my calls",negative
+13,"The delivery was late and the box was damaged",negative
+14,"Worst experience ever, I want a refund",negative
+15,"The app keeps crashing and is extremely slow",negative
+16,"Waste of money, I am very disappointed",negative
+17,"The food was cold and the waiter was rude",negative
+18,"Awful battery life and the screen is cracked",negative
+19,"Horrible performance, not worth buying",negative
+20,"The movie was boring and far too long",negative
+21,"The product is okay, nothing special",neutral
+22,"It arrived on Tuesday as scheduled",neutral
+23,"The service was average, neither good nor bad",neutral
+24,"The app has a standard interface with basic features",neutral
+25,"The package contains a charger and a manual",neutral
+26,"It works as described in the listing",neutral
+27,"The restaurant is located near the station",neutral
+28,"The phone comes in black and silver colours",neutral
+29,"Performance is acceptable for the price range",neutral
+30,"The movie runs for about two hours",neutral
